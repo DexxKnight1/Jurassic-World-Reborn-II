@@ -11,7 +11,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 ---
 
 Table of Contents
-- [[1.2.0]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v120---20261119) - 2026.11.19 (Latest)
+- [[1.2.1]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v121---20261202) - 2026.12.02 (Latest)
+- [[1.2.0]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v120---20261119) - 2026.11.19
 - [[1.1.9]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v119---20261112) - 2026.11.12
 - [[1.1.8]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v118---20261029) - 2026.10.29
 - [[1.1.7]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v117---20261020) - 2026.10.20
@@ -32,6 +33,165 @@ Table of Contents
 - [[1.0.2]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v102---20260511) - 2026.05.11
 - [[1.0.1]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v101---20260503) - 2026.05.03
 - [[1.0.0]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v100---20260424) - 2026.04.24 (Initial 1.20.1 Release)
+
+---
+
+# 🎮🔥 [JWR2-v1.2.1] - 2026.12.02
+
+> 📌 **HIGHLIGHT:** 9 New Mods (Full Environmental Tech Suite + Dynamic Surroundings & Mixins + Despawning Eggs Hatch + Log Begone) + 1 Shader Updated (E-LITE) + 34 Mods Updated + 4 Removed + **Forge 47.4.29** (stable)!
+
+---
+
+## ⚡ What's New in This Update
+
+- **New Mods — Environmental Tech Suite (5)**: the original Environmental Tech mods are now officially updated for 1.20+, bringing a deep multiblock tech line that replaces Void Miners
+- **New Mods — Ambient Immersion (2)**: Dynamic Surroundings (Expanded) + its Mixins compatibility patch for a full atmosphere overhaul
+- **New Mods — Quality of Life (2)**: Despawning Eggs Hatch & Log Begone
+- **1 Shader Updated**: E-LITE shaders (MakeUp edit)
+- **34 Mods Updated**: RFTools & Sophisticated suites, libraries and content mods
+- **4 Mods Removed**: No Chat Reports, Bye?Pregen!, Void Miners, Mango's MultiBlock Library
+- **Forge**: 47.4.29 (unchanged — stable build)
+
+---
+
+## 🔧 Fixed
+
+- No bug fixes in this update — this is a content, immersion and maintenance release.
+
+---
+
+## ➕ Added
+
+### 🆕 New Mods (9)
+
+**⚙️ Environmental Tech Suite (5)** — the original Environmental Tech mods are now officially updated for 1.20+, so the whole suite is in. It's a deep multiblock tech experience that cleanly replaces the older Void Miners mod.
+
+- **Environmental Tech** — the core tech mod: multiblock machines including **Void Miners, Lightning Rods, Solar Arrays and Nanobot Beacons**
+- **Environmental Energy** — various passive generators for the Environmental suite, such as Solar Panels and Lightning Rods
+- **Environmental Materials** — decorative and building blocks for the suite (e.g. Alabaster, Basalt, Marble)
+- **Environmental Core** — the core framework that powers the Environmental suite
+- **ValkyrieLib** — the shared code library required by ValkyrieofNight's and Valoryks' mods
+
+**🌄 Ambient Immersion (2)**
+
+- **Dynamic Surroundings (Expanded)** — a full atmosphere overhaul: dynamic biome-based ambient sounds, enhanced environmental effects (weather and atmosphere), contextual audio events and expanded ambient variety. It makes every biome feel alive **without altering core gameplay**, and aims for broad compatibility.
+- **Dynamic Surroundings (Expanded) Mixins** — a compatibility patch fixing sound recognition for tools/weapons from other mods. Instead of hardcoded class inheritance (which misclassifies items like Tinkers' swords and plays wrong sounds), it uses **item tags** for classification via a Mixin injection, with extra patches for pickaxes and off-hand swings. Client-side only.
+
+**🧰 Quality of Life (2)**
+
+- **Despawning Eggs Hatch** — instead of spawn eggs silently despawning, they **hatch into a baby version of the mob** when they would otherwise vanish — no more lost eggs.
+- **Log Begone** — a fork of *Shut Up Console* by Bravarly that removes annoying "missing" log spam caused by removed structures, biomes, blocks or items. By default it strips the Aether log spam.
+
+---
+
+## 🔄 Changed
+
+### 🎨 Updated Shaders (1)
+
+- **E-LITE shaders (MakeUp edit)**
+
+### 📦 Updated Mods (34)
+
+<details>
+<summary><strong>Click to expand full list of 34 updated mods</strong></summary>
+
+- [AMT] | Alex's Mobs: Tweaks
+- Applied Flux
+- Artifacts
+- AsyncParticles
+- Collective
+- Doggy Talents Next
+- Entity Culling
+- Euphoria Patches
+- FancyMenu
+- Furia Memory
+- GeckoLib
+- JourneyMap
+- Just Dire Things
+- Kotlin for Forge
+- Lootr Liaison
+- MalisisDoors Reborn
+- MalisisSwitches Reborn
+- McJtyLib
+- ModernFix
+- Oh The Biomes We've Gone
+- Optimized Block Entities [OBE]
+- quick pack
+- RFTools Base
+- RFTools Builder
+- RFTools Control
+- RFTools Power
+- RFTools Utility
+- RightClickHarvest
+- Sophisticated Backpacks
+- Sophisticated Core
+- Sophisticated Storage
+- Sophisticated Storage Create Integration
+- Thermal Unlimited
+- XNet
+
+</details>
+
+---
+
+## ➖ Removed
+
+### 🗑️ Removed Mods (4)
+
+- **No Chat Reports** — *Following Mojang's recent request to remove this mod from major platforms, it has been excluded to ensure smooth future updates and platform compliance. This removal does not affect gameplay or performance. If you prefer it, you can still download it manually from Modrinth.*
+- **Bye?Pregen!** — *Removed to fix server startup hangs and prevent conflicts with other world-generation and chunk optimization mods.*
+- **Void Miners** — *Replaced by the original Environmental Tech mod.*
+- **Mango's MultiBlock Library** — *No longer needed.*
+
+---
+
+## 📊 Impact Summary
+
+| Category | v1.2.0 | v1.2.1 | Changes |
+|----------|--------|--------|---------|
+| **New Mods** | 2 | 9 | ➕🔥🔥 |
+| **Mods Updated** | 32 | 34 | 🔄🔥🔥 |
+| **Shaders Updated** | 2 | 1 | 🎨 |
+| **Mods Removed** | 0 | 4 | 🗑️ Replaced |
+| **Critical Fixes** | 0 | 0 | — |
+| **Forge Version** | 47.4.29 | 47.4.29 | ✅ Stable |
+| **Overall Impact** | AsyncParticles & Applied TaCZ | Environmental Suite & Ambient Immersion | Major Content + Immersion |
+
+---
+
+## ⚠️ Upgrade Notes
+
+### ✅ Before Updating
+- 💾 **Backup your world** before installing this update — always recommended!
+- ⚙️ **Forge:** stays on **47.4.29** — no version change this time, but make sure your launcher is up to date.
+
+### 🎯 After Updating
+- ⛏️ **Void Miners → Environmental Tech**: existing Void Miner setups are replaced — rebuild your miners with the new multiblock Void Miners.
+- 🧩 **Bye?Pregen! removed**: fixes server startup hangs and world-gen conflicts; no player action needed.
+- 📚 **Mango's MultiBlock Library removed**: no longer needed — verify blocks depending on it are covered by Environmental Core.
+- 💬 **No Chat Reports removed**: for platform compliance, no gameplay impact; grab it from Modrinth manually if you want it.
+- 🎧 **Dynamic Surroundings**: client-side ambience — tune ambient volume in config if needed.
+- 📦 **34 mods refreshed** — the RFTools & Sophisticated suites, libraries and content mods updated to latest.
+- ✅ Verify mod compatibility with existing scripts and custom configurations
+- 📖 Ensure KubeJS scripts loaded correctly on server startup
+
+---
+
+## 🏆 Special Notes
+
+> **Update Priority: 🟠 MEDIUM–HIGH**
+> A major content-and-immersion release: the full **Environmental Tech suite** (5 mods) replaces Void Miners, **Dynamic Surroundings** adds full atmosphere/ambience, plus two quality-of-life additions (Despawning Eggs Hatch, Log Begone), one shader refresh, 34 mod updates and 4 cleanups.
+
+🔗 **All updates require a world backup as described above.**
+
+---
+
+## 🔗 Links
+
+- 💬 **Discord:** [Join Our Community](https://discord.gg/JMqZhxk7gA)
+- 🐙 **GitHub:** [Source Code & Repository](https://github.com/DexxKnight1/Jurassic-World-Reborn-II)
+- 🐛 **Issue Tracker:** [Report Bugs & Suggestions](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/issues)
+- 📜 **Full Changelog:** [Complete History](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md)
 
 ---
 
