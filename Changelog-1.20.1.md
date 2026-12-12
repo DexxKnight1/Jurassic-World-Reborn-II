@@ -209,10 +209,10 @@ Recommended for all players due to the large number of performance improvements 
 
 ## 🔗 Links
 
-- **GitHub:** github.com/DexxKnight1/Jurassic-World-Reborn-II
-- **Changelog:** github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md
-- **CurseForge:** legacy.curseforge.com/minecraft/modpacks/jurassic-world-reborn-2/files
-- **Discord:** discord.gg/JMqZhxk7gA
+- 💬 **Discord:** [Join Our Community](https://discord.gg/JMqZhxk7gA)
+- 🐙 **GitHub:** [Source Code & Repository](https://github.com/DexxKnight1/Jurassic-World-Reborn-II)
+- 🐛 **Issue Tracker:** [Report Bugs & Suggestions](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/issues)
+- 📜 **Full Changelog:** [Complete History](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md)
 
 ---
 
