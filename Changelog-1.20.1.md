@@ -11,7 +11,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 ---
 
 Table of Contents
-- [[1.2.1]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v121---20261202) - 2026.12.02 (Latest)
+- [[1.2.2]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v122---20261212) - 2026.12.12 (Latest)
+- [[1.2.1]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v121---20261202) - 2026.12.02
 - [[1.2.0]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v120---20261119) - 2026.11.19
 - [[1.1.9]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v119---20261112) - 2026.11.12
 - [[1.1.8]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v118---20261029) - 2026.10.29
@@ -33,6 +34,189 @@ Table of Contents
 - [[1.0.2]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v102---20260511) - 2026.05.11
 - [[1.0.1]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v101---20260503) - 2026.05.03
 - [[1.0.0]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v100---20260424) - 2026.04.24 (Initial 1.20.1 Release)
+
+---
+
+# 🎮🔥 [JWR2-v1.2.2] - 2026.12.12
+
+## 📌 HIGHLIGHT
+
+**Performance & QoL Mega Update** — 11 new mods, 41 updated, 2 shaders refreshed and 3 mods removed. This update is all about smoothness, stability, and quality of life: from multithreaded chunk generation to smarter culling and recipe-conflict solutions.
+
+**Forge Version:** 47.4.29
+
+---
+
+## ⚡ What's New
+
+- 🚀 **11 new mods** focused on performance and QoL
+- 🔄 **41 mods updated** to the latest versions
+- 🎨 **2 shaders** refreshed
+- 🗑️ **3 mods removed** (replaced by better alternatives)
+- ⚡ Forge **47.4.29**
+
+---
+
+## 🔧 Fixed
+
+- No critical fixes in this release — the focus is on additions and optimization.
+
+---
+
+## ➕ Added
+
+### 🚀 Chunk & Worldgen Performance
+
+**FastChunkGen** — Multithreaded chunk generation, up to **6.2× faster** than the Forge generator. Includes Threaded Lighting and is fully Safe For Modpacks.
+
+**Noise Boost** — Deep noise-generation optimizations with measurable benchmark results and memory leak fixes (NoiseChunk, Climate.RTree, PerlinNoise).
+
+### 🎨 Create & Rendering Optimizations
+
+**StellarCreateOptimization (SCO)** — Client-side and server-side optimizations for Create mechanics, with benchmark tables and broad compatibility.
+
+**Sodium Density Culling** — Smarter culling of dense blocks — less stutter and more stable FPS (BEFORE/AFTER).
+
+**Cerulean** — Server-side tick/method optimization (replaces Icterine).
+
+**QNM** — Block state optimization for wood post blocks.
+
+### ⚙️ Recipe & Crafting Harmony
+
+**Polymorph+** — Resolves recipe conflicts when multiple mods use the same ingredients. Scroll selector, shortcuts and favorites.
+
+**Polymorphic Tinkers** — Tinkers' Construct casting tables and basins remember metal variants.
+
+### 🛠️ Quality of Life
+
+**Easy Building** — Building helper for faster and more precise block placement.
+
+**Mount UI Fix** — Hunger and experience bars stay visible while mounted (author: ol1v3).
+
+#### Complete list of new mods
+- FastChunkGen
+- Cerulean
+- QNM
+- Moscovium
+- StellarCreateOptimization
+- Polymorph+
+- Polymorphic Tinkers
+- Easy Building
+- Mount UI Fix
+- Sodium Density Culling
+- Noise Boost
+
+---
+
+## 🔄 Changed
+
+### Shaders
+
+| Shader | Status |
+|---|---|
+| Complementary Shaders - Reimagined | ✅ Updated |
+| Complementary Shaders - Unbound | ✅ Updated |
+
+### Mods Updated
+
+<details>
+<summary><b>📦 41 mods updated (click to expand)</b></summary>
+
+- [AMT] Alex's Mobs: Tweaks
+- [TaCZ] Timeless and Classics Zero Guns
+- AmbientSounds 6
+- Applied Flux
+- BandwidthOptimizer
+- Collective
+- Colorwheel
+- Cooking for Blockheads
+- Deimos Lib
+- Despawn Tweaks
+- Entity Culling
+- Euphoria Patches
+- Fast Async World Save
+- Fast IP Ping
+- FTB Chunks
+- Fusion (Connected Textures)
+- Iron Jetpacks
+- JourneyMap
+- Just Dire Things
+- MalisisSwitches Reborn
+- MES - Moog's End Structures
+- MMV - Moog's Missing Villages
+- MNS - Moog's Nether Structures
+- Moog's Structure Lib
+- MSS - Moog's Soaring Structures
+- MTR - Moog's Temples Reimagined
+- MVS - Moog's Voyager Structures
+- NightLib
+- Redirected
+- RFTools Base
+- RFTools Utility
+- Rhenium
+- Sophisticated Backpacks
+- Sophisticated Core
+- Sophisticated Storage
+- Structure Essentials
+- SuperMartijn642's Core Lib
+- TxniLib
+- XNet
+
+</details>
+
+---
+
+## ➖ Removed
+
+- **Icterine** — replaced by **Cerulean**
+- **OptiLeaves** — no longer needed
+- **Polymorph** — replaced by **Polymorph+**
+
+---
+
+## 📊 Impact Summary
+
+| Category | Count | Details | Changes |
+|---|---|---|---|
+| New Mods | 11 | Performance, Create & QoL | ➕🔥🔥 |
+| Mods Updated | 41 | Latest versions | 🔄🔥🔥🔥 |
+| Shaders Updated | 2 | Complementary R & U | 🎨 |
+| Mods Removed | 3 | Replaced / Unneeded | 🗑️ Replaced |
+| Critical Fixes | 0 | — | 🛠️ 0 |
+| Forge Version | 47.4.29 | ✅ Stable | ⚡ Upgraded |
+| **Overall Impact** | **HIGH** | **Massive perf & QoL boost** | **🚀🔥🔥🔥** |
+
+---
+
+## ⚠️ Upgrade Notes
+
+**Before updating:**
+- Backup your world!
+
+**After updating:**
+- Expect noticeably better performance and more stable FPS, especially in Create machines and during chunk generation.
+- A clean install of the modpack is recommended for the best results.
+
+---
+
+## 🏆 Special Notes
+
+**Update Priority: HIGH**
+
+Recommended for all players due to the large number of performance improvements and QoL enhancements.
+
+---
+
+## 🔗 Links
+
+- **GitHub:** github.com/DexxKnight1/Jurassic-World-Reborn-II
+- **Changelog:** github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md
+- **CurseForge:** legacy.curseforge.com/minecraft/modpacks/jurassic-world-reborn-2/files
+- **Discord:** discord.gg/JMqZhxk7gA
+
+---
+
+**🦖 UPDATE NOW AND RULE THE JURASSIC WORLD! 🔥**
 
 ---
 
