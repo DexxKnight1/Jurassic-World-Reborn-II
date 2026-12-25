@@ -11,7 +11,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 ---
 
 Table of Contents
-- [[1.2.2]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v122---20261212) - 2026.12.12 (Latest)
+- [[1.2.3]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v123---20261225) - 2026.12.25 (Latest)
+- [[1.2.2]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v122---20261212) - 2026.12.12
 - [[1.2.1]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v121---20261202) - 2026.12.02
 - [[1.2.0]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v120---20261119) - 2026.11.19
 - [[1.1.9]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v119---20261112) - 2026.11.12
@@ -34,6 +35,220 @@ Table of Contents
 - [[1.0.2]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v102---20260511) - 2026.05.11
 - [[1.0.1]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v101---20260503) - 2026.05.03
 - [[1.0.0]](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md#-jwr2-v100---20260424) - 2026.04.24 (Initial 1.20.1 Release)
+
+---
+
+# 🎮🔥 [JWR2-v1.2.3] - 2026.12.25
+
+**Forge version: 47.4.32**
+
+---
+
+## 📌 HIGHLIGHT
+
+**JEI Overhaul & Jade Inspector Update** — **8 new mods**, **57 updated**, **1 shader** refreshed, **2 removed**. JEI gets faster and tidier (JEIOptimizer + Collapsible Groups with 2,553 groups), while Jade tooltips get richer (Curios, Lootr, TaCZ). The JINZAI urban pack rounds it out. **Forge 47.4.32**.
+
+---
+
+## ⚡ What's New
+
+- ⚡ **8 new mods** — JEI performance, Jade inspectors, JINZAI decor
+- 🗂️ **Collapsible Groups:** **2,553 custom JSON groups** across 96 categories → JEI list **−80%+** pages
+- 🧵 **JEIOptimizer:** multithreaded JEI index — **−94%** filter build, **−45%** JEI startup, **−42%** connect time
+- 🔷 **Jade inspectors:** Curios gear, Lootr chest status, TaCZ gun info
+- 🚦 **JINZAI pack:** Street props, Traffic lights, Timely Advance
+- 🔄 **57 mods updated** • 🎨 **1 shader** (Solas) • 🗑️ **2 removed**
+- ⚙️ **Forge 47.4.32** — upgraded
+
+---
+
+## 🔧 Fixed
+
+- No critical fixes in this release — focus is on JEI performance and the inspectors.
+
+---
+
+## ➕ Added
+
+### ⚡ JEI Performance & Search
+
+**JEIOptimizer** — replaces JEI Rewired. Retains fast, multithreaded JEI loading while ensuring full compatibility with current JEI builds. It builds JEI's search index across worker threads instead of a single main thread, and unlocks the latest Collapsible Groups improvements. *(Client-only — the server doesn't need it.)*
+
+**Real-world benchmark:**
+
+| Phase | Vanilla JEI | + JEIOptimizer | Reduction |
+|---|---|---|---|
+| Building ingredient filter | 12.00 s | 0.79 s | **−94% (15× faster)** |
+| Starting JEI total | 25.84 s | 14.17 s | **−45%** |
+| Total connect time | ~40 s | ~23 s | **−42% (−17 s)** |
+
+**Collapsible Groups (JEI/EMI)** — **2,553 custom JSON groups** created across 96 categories, cutting the JEI item list by **over 80% of its pages** — a cleaner, faster and less cluttered browsing experience.
+
+### 🔷 Jade Inspectors (NullSc4pe)
+
+**Jade + Curios: Curios Inspector** — shows Curios slot information in the Jade tooltip. Look at a player or mob and see its equipped Curios gear.
+
+**Jade: Lootr | Loot Chest Status & Restock Timer** — shows Lootr chest status and the restock timer in the Jade tooltip — see at a glance whether a chest was looted and when it restocks.
+
+**TACZ / Jade Compatibility** — Timeless and Classics Zero addon. TaCZ gun/ammo info right in the Jade tooltip.
+
+### 🚦 JINZAI Urban Pack (crazyjinzai)
+
+**JINZAI Street props** — urban street-side decor: benches, tables, signs and other street details for your builds.
+
+**JINZAI Traffic lights** — traffic lights as decorative/utility blocks.
+
+**JINZAI Traffic lights: Timely Advance** — addon that expands the Traffic lights mod with extra variants and features.
+
+### Added Mods (8)
+
+- JEIOptimizer
+- Collapsible Groups (JEI/EMI)
+- Jade + Curios: Curios Inspector
+- Jade: Lootr | Loot Chest Status & Restock Timer
+- TACZ / Jade Compatibility
+- JINZAI Street props
+- JINZAI Traffic lights
+- JINZAI Traffic lights: Timely Advance
+
+---
+
+## 🔄 Changed
+
+### Updated Shaders (1)
+
+| Shader | Status |
+|---|---|
+| Solas Shader | ✅ Updated |
+
+### Updated Mods
+
+<details>
+<summary><strong>Click to expand the list (57 mods)</strong></summary>
+
+- [AMT] | Alex's Mobs: Tweaks
+- [QAPI] | Quantified API
+- [TaCZ] Curios For Ammo Box
+- [TaCZ] Applied Ammo Box
+- AmbientSounds 6
+- Anvil Restoration
+- AsyncParticles
+- BandwidthOptimizer
+- Beautiful Enchanted Books
+- Better Biome Blend
+- Botania
+- Carry On
+- Cloth Config API
+- CodeChicken Lib
+- Collective
+- Compass to Map: JourneyMap & Explorer's Compass & Nature's Compass & Structure Compass
+- CreativeCore
+- Cupboard
+- Doggy Talents Next
+- Durability Tooltip
+- Entangled
+- Euphoria Patches
+- FancyMenu
+- FastChunkGen
+- Fixed Anvil Repair Cost
+- Fossils and Archeology: Revival
+- Fusion (Connected Textures)
+- ImmediatelyFast
+- Jade 🔍
+- Just Enough Items (JEI)
+- Laser Bridges & Doors
+- Lootr
+- MalisisDoors Reborn
+- MezzConfig
+- ModernFix
+- Moog's Structure Lib (moogs_structures)
+- Moonlight Lib
+- More Hitboxes
+- Noise Boost
+- Optimized Block Entities [OBE]
+- Redirected
+- Reskillable Reimagined
+- Simple Magnets
+- Sodium/Embeddium Options API
+- Sophisticated Core
+- Sophisticated Storage
+- Spider Overhaul
+- StellarCreateOptimization
+- SuperMartijn642's Config Lib
+- SuperMartijn642's Core Lib
+- Tesseract
+- Trash Cans
+- Treasure2
+- TxniLib
+- Underlay
+- Weaker Spiderwebs
+- Wireless Chargers
+
+</details>
+
+---
+
+## ➖ Removed
+
+- **JEI Rewired [JEIR]** — replaced by **JEIOptimizer**. JEI Rewired is tied to older JEI versions and no longer updates often enough to keep up with weekly JEI releases. Switching to JEIOptimizer lets us stay on the latest JEI builds, unlock newer Collapsible Groups improvements and keep fast synchronous JEI loading on world join.
+- **Yeetus Experimentus** — no longer needed.
+
+---
+
+## 📊 Impact Summary
+
+| Category | v1.2.2 | v1.2.3 | Changes |
+|---|---|---|---|
+| New Mods | 11 | **8** | ➕🔥🔥 |
+| Mods Updated | 41 | **57** | 🔄🔥🔥🔥 |
+| Shaders Updated | 2 | **1** | 🎨 |
+| Mods Removed | 3 | **2** | 🗑️ Replaced |
+| Critical Fixes | 0 | **0** | — |
+| Forge Version | 47.4.29 | **47.4.32** | ⚡ Upgraded |
+| **Overall Impact** | Performance & QoL Mega | **JEI Overhaul & Jade Inspector** | Speed + Inspect |
+
+---
+
+## ⚠️ Upgrade Notes
+
+### Before Updating
+1. **Backup your world** — always make a safety copy before updating.
+
+### After Updating
+1. **Forge 47.4.32** — bump your Forge version in the launcher/profile.
+2. **JEI Rewired → JEIOptimizer** — direct swap, client-only, no config needed.
+3. **Collapsible Groups** — 2,553 groups are pre-wired into 96 categories; the JEI list drops by 80%+ automatically.
+4. **Jade inspectors** — you need Jade (already in the pack), Curios and Lootr (already in the pack).
+5. **JINZAI pack** — purely decorative; works with no extra configuration.
+6. **Verify scripts/configs** — make sure KubeJS scripts and custom configs load correctly.
+
+> **⚠️ CRITICAL:** Backup your world before updating. All updates listed in **All updates** follow this policy.
+
+---
+
+## 🏆 Special Notes
+
+**Update Priority: 🟠 MEDIUM–HIGH**
+
+- **JEIOptimizer** → multithreaded JEI index: −94% filter build, −45% JEI startup, −42% connect time.
+- **Collapsible Groups** → 2,553 groups / 96 categories → JEI list −80%+.
+- **Jade inspectors** → Curios gear, Lootr chest status/restock, TaCZ gun info in the tooltip.
+- **JINZAI pack** → urban street decor and traffic lights for city builds.
+- **57 mods updated**, 2 removed, Forge 47.4.32.
+- World backup required; everything else is standard procedure.
+
+---
+
+## 🔗 Links
+
+- 💬 **Discord:** [Join Our Community](https://discord.gg/JMqZhxk7gA)
+- 🐙 **GitHub:** [Source Code & Repository](https://github.com/DexxKnight1/Jurassic-World-Reborn-II)
+- 🐛 **Issue Tracker:** [Report Bugs & Suggestions](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/issues)
+- 📜 **Full Changelog:** [Complete History](https://github.com/DexxKnight1/Jurassic-World-Reborn-II/blob/main/Changelog-1.20.1.md)
+
+---
+
+**🦖 UPDATE NOW AND RULE THE JURASSIC WORLD! 🔥**
 
 ---
 
